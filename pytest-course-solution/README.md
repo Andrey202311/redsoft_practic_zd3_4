@@ -63,13 +63,13 @@ pip install pytest pytest-html pytest-cov
 ### 2. Запуск тестов
 ```bash
 # Базовый запуск
-python -m pytest tests/ -v
+pytest -v
 
-# С HTML отчетом
-python -m pytest tests/ --html=reports/test_report.html --self-contained-html
+# С HTML отчётом
+pytest --html=reports/test_report.html --self-contained-html
 
 # С анализом покрытия
-python -m pytest tests/ --cov=src --cov-report=html --cov-report=term
+pytest --cov=src --cov-report=html --cov-report=term
 
 # Используя скрипты
 python run_tests.py
